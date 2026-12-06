@@ -1,0 +1,35 @@
+cohort,drug,ae,a,n_drug,n_cohort,pct,ror,ci_lo,ci_hi,ic025
+GIST,avapritinib,ICH,19,3647,20613,0.52,1.77,1.04,3.01,-0.15
+GIST,avapritinib,Thrombocytopenia,57,3647,20613,1.56,0.8,0.6,1.07,-0.7
+GIST,avapritinib,Cognitive,404,3647,20613,11.08,11.3,9.46,13.5,1.79
+GIST,ripretinib,ICH,1,4022,20613,0.02,0.06,0.01,0.44,-7.0
+GIST,ripretinib,Thrombocytopenia,16,4022,20613,0.4,0.18,0.11,0.29,-3.04
+GIST,ripretinib,Cognitive,71,4022,20613,1.77,0.56,0.43,0.72,-1.08
+GIST,imatinib,ICH,19,4838,20613,0.39,1.24,0.73,2.1,-0.55
+GIST,imatinib,Thrombocytopenia,78,4838,20613,1.61,0.82,0.64,1.06,-0.59
+GIST,imatinib,Cognitive,46,4838,20613,0.95,0.27,0.2,0.36,-2.07
+GIST,sunitinib,ICH,15,3556,20613,0.42,1.33,0.75,2.37,-0.55
+GIST,sunitinib,Thrombocytopenia,200,3556,20613,5.62,5.41,4.41,6.62,1.35
+GIST,sunitinib,Cognitive,46,3556,20613,1.29,0.4,0.29,0.54,-1.63
+GIST,regorafenib,ICH,1,651,20613,0.15,0.45,0.06,3.25,-4.62
+GIST,regorafenib,Thrombocytopenia,12,651,20613,1.84,0.98,0.55,1.76,-1.0
+GIST,regorafenib,Cognitive,8,651,20613,1.23,0.42,0.21,0.84,-2.38
+AML,venetoclax,ICH,255,25370,62344,1.01,0.6,0.52,0.69,-0.68
+AML,venetoclax,Thrombocytopenia,2339,25370,62344,9.22,1.22,1.15,1.29,0.08
+AML,venetoclax,Neutropenia,2826,25370,62344,11.14,0.72,0.69,0.76,-0.32
+AML,midostaurin,ICH,11,805,62344,1.37,0.98,0.54,1.78,-1.06
+AML,midostaurin,Thrombocytopenia,106,805,62344,13.17,1.68,1.37,2.07,0.34
+AML,midostaurin,Neutropenia,188,805,62344,23.35,2.01,1.71,2.37,0.57
+AML,gilteritinib,ICH,52,3149,62344,1.65,1.2,0.9,1.59,-0.22
+AML,gilteritinib,Thrombocytopenia,375,3149,62344,11.91,1.53,1.36,1.71,0.34
+AML,gilteritinib,Neutropenia,320,3149,62344,10.16,0.73,0.65,0.82,-0.57
+AML,azacitidine,ICH,253,15650,62344,1.62,1.23,1.06,1.42,0.0
+AML,azacitidine,Thrombocytopenia,1493,15650,62344,9.54,1.23,1.15,1.31,0.11
+AML,azacitidine,Neutropenia,2898,15650,62344,18.52,1.74,1.66,1.83,0.42
+AML,avapritinib,ICH,1,138,62344,0.72,0.51,0.07,3.68,-4.48
+AML,avapritinib,Thrombocytopenia,18,138,62344,13.04,1.65,1.01,2.72,-0.17
+AML,avapritinib,Neutropenia,13,138,62344,9.42,0.68,0.38,1.2,-1.42
+CO_ADMIN,Avapritinib + Venetoclax,ICH/Plt/Cog,0,23,12651,0.0,,,,
+CO_ADMIN,Avapritinib + Anticoagulants (warfarin/apixaban/rivaroxaban/enoxaparin),ICH/Plt/Cog,2,166,12651,1.2,,,,
+CO_ADMIN,Avapritinib + Azoles/CYP3A4i (fluconazole/voriconazole/posaconazole/clarithromycin/itraconazole),ICH/Plt/Cog,0,47,12651,0.0,,,,
+CO_ADMIN,Avapritinib + Antiplatelets (aspirin/clopidogrel),ICH/Plt/Cog,3,511,12651,0.59,,,,
