@@ -3,7 +3,7 @@
 **Author:** Jacob M. Bailey¹\*  
 **Affiliation:** ¹Independent Researcher  
 **Correspondence:** [jacob.michael.bailey@gmail.com](mailto:jacob.michael.bailey@gmail.com) | **ORCID:** [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772)  
-**Code & Data Repository:** [https://github.com/jmbailey-bio/PDGFRA](https://github.com/jmbailey-bio/PDGFRA)  
+**Code & Data Repository:** [https://github.com/jmbailey-bio/PDGFRA](https://github.com/jmbailey-bio/PDGFRA) | **DOI:** [10.5281/zenodo.24907882](https://doi.org/10.5281/zenodo.24907882)  
 **Manuscript Type:** Original Research / Methodology & Translational Pharmacovigilance Preprint | **Date:** December 6, 2026  
 **Keywords:** *PDGFRA*, gastrointestinal stromal tumor (GIST), avapritinib, CellGemma, foundation perturbation models, OpenFDA FAERS, disproportionality analysis, P-glycoprotein drug–drug interaction, PROTAC, CNS-MPO
 

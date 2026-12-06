@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this preprint, code, or dataset, please cite it as below."
+type: software
+title: "Empirical Auditing of Foundation Perturbation Models in Precision Oncology: Multi-Modal Target Triage, Stratified Pharmacovigilance, and Structure-Guided PROTAC Design for PDGFRA-Driven Malignancies"
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    email: "jacob.michael.bailey@gmail.com"
+    affiliation: "Independent Researcher"
+doi: "10.5281/zenodo.24907882"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/jmbailey-bio/PDGFRA"
+url: "https://doi.org/10.5281/zenodo.24907882"
+keywords:
+  - PDGFRA
+  - GIST
+  - avapritinib
+  - PROTAC
+  - OpenFDA FAERS
+  - CellGemma
+  - precision oncology
+  - CNS-MPO

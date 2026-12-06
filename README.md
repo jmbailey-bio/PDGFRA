@@ -1,9 +1,11 @@
 # Verified AI Target-Triage: *PDGFRA* (`ENSG00000134853`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24907882.svg)](https://doi.org/10.5281/zenodo.24907882)
+
 Reproducible analysis scripts, datasets, 300-DPI figures, preclinical dossier, and preprint manuscript accompanying:
 
 > **Empirical Auditing of Foundation Perturbation Models in Precision Oncology: Multi-Modal Target Triage, Stratified Pharmacovigilance, and Structure-Guided PROTAC Design for *PDGFRA*-Driven Malignancies**  
-> Jacob M. Bailey ([ORCID 0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772) | `jacob.michael.bailey@gmail.com`)
+> Jacob M. Bailey ([ORCID 0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772) | `jacob.michael.bailey@gmail.com` | DOI: [10.5281/zenodo.24907882](https://doi.org/10.5281/zenodo.24907882))
 
 ## Key Documents
 * **Preprint Manuscript (Markdown & Typeset PDF):** [PDGFRA_Verified_AI_Target_Triage_Preprint.md](PDGFRA_Verified_AI_Target_Triage_Preprint.md) | [PDGFRA_Verified_AI_Target_Triage_Preprint.pdf](PDGFRA_Verified_AI_Target_Triage_Preprint.pdf)
