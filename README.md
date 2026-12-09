@@ -1,5 +1,7 @@
 # Verified AI Target-Triage: *PDGFRA* (`ENSG00000134853`)
 
+Not yet passed internal AI review.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24907882.svg)](https://doi.org/10.5281/zenodo.24907882)
 
 Reproducible analysis scripts, datasets, 300-DPI figures, preclinical dossier, and preprint manuscript accompanying:
